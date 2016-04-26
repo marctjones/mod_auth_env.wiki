@@ -33,9 +33,9 @@ Enable the module
 Configure mod_auth_env to use a variable from mod_gnu_tls to specify the REMOTE USER:
 
     <Location />
-        AuthType Fake
-        AuthFakeUser SSL_CLIENT_S_AN0
-        #AuthFakeUser Marc
+        AuthType Env
+        AuthEnvUser SSL_CLIENT_S_AN0
+        #AuthEnvUser Marc
         #AuthGroupFile /etc/apache2/groups
         Require group freedombox
         #Require valid-user
